@@ -18,9 +18,6 @@ CS student at **MIMUW, University of Warsaw** — top-ranked CS program in Europ
 **Databases:** PostgreSQL, MongoDB, Firebase  
 **Tools:** Git, Docker, Linux, Bash
 
-## Featured projects
-- [Project Name](#) — one-line summary
-- [Project Name](#) — one-line summary
 
 ## Contact
 📧 a.hordiienko@student.uw.edu.pl  
